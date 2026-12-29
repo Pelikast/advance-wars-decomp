@@ -1,0 +1,11 @@
+# built files
+build/
+__pycache__/
+
+# never publish the game
+*.gba
+*.sav
+
+# the compiler, installed separately
+tools/agbcc/
+tools/agbcc

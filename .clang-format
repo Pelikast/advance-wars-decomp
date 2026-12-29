@@ -1,0 +1,26 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 110
+BreakBeforeBraces: Allman
+SortIncludes: Never
+ReflowComments: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortEnumsOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AlignConsecutiveMacros: Consecutive
+AlignTrailingComments:
+  Kind: Always
+IndentCaseLabels: false
+IndentGotoLabels: false
+AlignEscapedNewlines: DontAlign
+BreakBeforeBinaryOperators: NonAssignment
+PointerAlignment: Right
+SpaceAfterCStyleCast: false
+PenaltyReturnTypeOnItsOwnLine: 1000
+MaxEmptyLinesToKeep: 1
+KeepEmptyLines:
+  AtStartOfBlock: false
+  AtStartOfFile: false
+BreakBeforeTernaryOperators: true
